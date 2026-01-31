@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Login Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+}
+
+/* HIDE CHECKBOX */
+#login-toggle{
+    display:none;
+}
+
+/* LOGIN PAGE */
+.login-container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    background:#fff;
+    padding:40px;
+    width:350px;
+    border-radius:12px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.login-box h2{
+    margin-bottom:20px;
+    color:#333;
+}
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+    outline:none;
+}
+
+.login-box label{
+    display:block;
+    margin-top:15px;
+    background:#667eea;
+    color:#fff;
+    padding:12px;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-box label:hover{
+    background:#5a67d8;
+}
+
+/* DASHBOARD */
+.dashboard{
+    display:none;
+    min-height:100vh;
+    background:#f4f6fb;
+}
+
+/* SHOW DASHBOARD AFTER LOGIN */
+#login-toggle:checked ~ .login-container{
+    display:none;
+}
+#login-toggle:checked ~ .dashboard{
+    display:block;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#2d3748;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbar h1{
+    color:#fff;
+    font-size:22px;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+}
+
+.navbar ul li{
+    margin-left:25px;
+}
+
+.navbar ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.navbar ul li a:hover{
+    color:#a3bffa;
+}
+
+/* CONTENT */
+.content{
+    padding:40px;
+}
+
+.section{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    margin-bottom:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.section h2{
+    margin-bottom:10px;
+    color:#2d3748;
+}
+
+.section p{
+    color:#555;
+    line-height:1.6;
+}
+
+/* SKILLS */
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+}
+
+.skill-box{
+    background:#667eea;
+    color:#fff;
+    padding:15px;
+    border-radius:8px;
+    text-align:center;
+}
+
+/* MENU */
+.menu-list li{
+    margin:8px 0;
+    color:#444;
+}
+</style>
+</head>
+<body>
+
+<input type="checkbox" id="login-toggle">
+
+<!-- LOGIN -->
+<div class="login-container">
+    <div class="login-box">
+        <h2>Welcome Back</h2>
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <label for="login-toggle">Login</label>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard">
+    <div class="navbar">
+        <h1>My Dashboard</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#menu">Menu</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <div class="section" id="home">
+            <h2>Home</h2>
+            <p>This is a professional dashboard interface created using pure HTML and CSS.</p>
+        </div>
+
+        <div class="section" id="about">
+            <h2>About</h2>
+            <p>This layout is suitable for portfolios, admin panels, and UI concepts without JavaScript.</p>
+        </div>
+
+        <div class="section" id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill-box">HTML</div>
+                <div class="skill-box">CSS</div>
+                <div class="skill-box">UI Design</div>
+                <div class="skill-box">Responsive Layout</div>
+            </div>
+        </div>
+
+        <div class="section" id="menu">
+            <h2>Menu</h2>
+            <ul class="menu-list">
+                <li>Dashboard</li>
+                <li>Profile</li>
+                <li>Settings</li>
+                <li>Logout</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
