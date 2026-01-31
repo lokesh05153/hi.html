@@ -1,5 +1,5 @@
-name1 = "LOKESH"
-name2 = "LAVS"
+name1 = "naveen"
+name2 = "hi"
 
 heart = f"""
   **     **        **     **
